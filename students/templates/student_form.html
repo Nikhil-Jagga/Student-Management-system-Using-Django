@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+</head>
+<body>
+
+<h2>Add Student</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    Roll: <input type="number" name="roll"><br><br>
+    Name: <input type="text" name="name"><br><br>
+    Class: <input type="text" name="class"><br><br>
+    Age: <input type="number" name="age"><br><br>
+    Contact: <input type="text" name="contact"><br><br>
+
+    <button type="submit">Save Student</button>
+</form>
+
+<br>
+
+<a href="{% url 'student_list' %}">Go to Student List</a>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Update Student</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #6a11cb, #2575fc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .form-box {
+        background: #fff;
+        padding: 25px 30px;
+        width: 400px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 10px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    .btn-group {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+
+    button {
+        width: 48%;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        color: white;
+    }
+
+    .update-btn {
+        background: #28a745;
+    }
+
+    .cancel-btn {
+        background: #dc3545;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Update Student</h2>
+
+    <form>
+        <label>Student ID</label>
+        <input type="text" value="1" readonly>
+
+        <label>Full Name</label>
+        <input type="text" value="Nikhil Jagga">
+
+        <label>Email</label>
+        <input type="email" value="nikhil@gmail.com">
+
+        <label>Phone</label>
+        <input type="tel" value="9876543210">
+
+        <label>Course</label>
+        <select>
+            <option>B.Tech</option>
+            <option>B.Sc</option>
+            <option>B.Com</option>
+            <option>MBA</option>
+            <option>MCA</option>
+        </select>
+
+        <div class="btn-group">
+            <button class="update-btn" type="submit">Update</button>
+            <button class="cancel-btn" type="button" onclick="window.location.href='student_list.html'">Cancel</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
